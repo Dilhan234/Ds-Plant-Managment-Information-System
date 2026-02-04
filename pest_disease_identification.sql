@@ -1,0 +1,47 @@
+CREATE TABLE pest_disease_identification (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    plant_name VARCHAR(100) NOT NULL,
+    pest_disease_name VARCHAR(100),
+    type VARCHAR(50), -- Pest or Disease
+    symptoms TEXT,
+    affected_stage VARCHAR(50),
+    severity VARCHAR(50),
+    control_method TEXT,
+    chemical_recommendation TEXT,
+    biological_recommendation TEXT,
+    cultural_practices TEXT,
+    description TEXT,
+    image_url VARCHAR(255)
+);
+INSERT INTO pest_disease_identification 
+(plant_name, pest_disease_name, type, symptoms, affected_stage, severity, control_method, chemical_recommendation, biological_recommendation, cultural_practices, description, image_url)
+VALUES
+('Tomato','Tomato Leaf Curl Virus','Disease','Leaves curl, yellowing, stunted growth','Vegetative','High','Use resistant varieties and remove infected plants','Imidacloprid 0.3%','Release ladybugs','Crop rotation, sanitation','Affects tomato leaves and reduces yield','images/tomato_leaf_curl.png'),
+('Tomato','Aphids','Pest','Small green insects on leaves, sticky honeydew','Vegetative','Medium','Spray neem oil or insecticides','Imidacloprid 0.3%','Release ladybugs','Remove weeds and infected leaves','Common tomato pest causing stunted growth','images/aphids.png'),
+('Tomato','Powdery Mildew','Disease','White powdery spots on leaves','Vegetative','Medium','Use sulfur-based fungicides','Sulfur 0.2%','Introduce beneficial fungi','Remove affected leaves, good airflow','Fungal disease affecting leaves','images/powdery_mildew.png'),
+('Tomato','Tomato Fruit Borer','Pest','Holes in fruits, frass inside','Fruiting','High','Trap crops and pesticides','Spinosad 0.2%','Release Trichogramma','Remove infected fruits','Larvae bore into tomato fruits','images/tomato_fruit_borer.png'),
+('Tomato','Whitefly','Pest','Yellowing leaves, honeydew, sooty mold','Vegetative','Medium','Use yellow sticky traps','Imidacloprid 0.3%','Encourage predatory insects','Remove weeds','Transmits viruses and reduces growth','images/whitefly.png'),
+('Potato','Late Blight','Disease','Dark lesions on leaves and stems','Vegetative','High','Apply fungicides promptly','Mancozeb 0.25%','Use Trichoderma spp.','Destroy infected debris','Serious fungal disease in potato','images/late_blight.png'),
+('Potato','Potato Aphid','Pest','Small aphids on stem and leaves','Vegetative','Medium','Spray neem or insecticides','Imidacloprid 0.3%','Encourage ladybugs','Remove affected leaves','Transmits viral diseases','images/potato_aphid.png'),
+('Potato','Black Scurf','Disease','Black lesions on tuber surface','Tuber formation','Medium','Use clean seed tubers','Fungicide treatment','Use Trichoderma spp.','Crop rotation','Affects tuber quality and yield','images/black_scurf.png'),
+('Rice','Brown Planthopper','Pest','Yellowing, wilting, hopperburn','Tillering','High','Use resistant varieties','Buprofezin 0.3%','Encourage spiders','Avoid excessive nitrogen','Major rice pest affecting seedlings','images/brown_planthopper.png'),
+('Rice','Rice Blast','Disease','Lesions on leaves, panicles','Tillering','High','Apply fungicides','Tricyclazole 0.1%','Introduce Trichoderma','Remove affected residues','Fungal disease causing yield loss','images/rice_blast.png'),
+('Rice','Leaf Folder','Pest','Folded leaves with larvae inside','Vegetative','Medium','Spray insecticides','Chlorantraniliprole 0.18%','Use natural predators','Remove weeds','Larvae feed on leaf tissue','images/leaf_folder.png'),
+('Maize','Stem Borer','Pest','Holes in stem, wilting','Vegetative','High','Trap crops and insecticides','Chlorpyrifos 0.2%','Release Trichogramma','Destroy infected stems','Larvae bore into maize stems','images/stem_borer.png'),
+('Maize','Maize Leaf Spot','Disease','Brown spots on leaves','Vegetative','Medium','Fungicide application','Mancozeb 0.25%','Apply Trichoderma','Remove affected leaves','Fungal leaf disease','images/maize_leaf_spot.png'),
+('Banana','Banana Weevil','Pest','Tunneling in pseudostem, reduced growth','Vegetative','High','Remove infected plants','Thiamethoxam','Release predatory beetles','Crop rotation and sanitation','Major pest causing yield losses in bananas','images/banana_weevil.png'),
+('Banana','Panama Disease','Disease','Yellowing leaves, wilting','Vegetative','High','Use resistant varieties','Fungicides not very effective','Soil microorganisms','Sanitation and crop rotation','Fungal disease causing plant death','images/panama_disease.png'),
+('Mango','Powdery Mildew','Disease','White powdery growth on leaves','Flowering','Medium','Apply sulfur-based fungicides','Sulfur 0.2%','Trichoderma spp.','Prune affected leaves','Affects flowers and fruits','images/mango_powdery_mildew.png'),
+('Mango','Mango Hopper','Pest','Sap-sucking insects, flower drop','Flowering','Medium','Spray neem or insecticide','Imidacloprid','Release predatory insects','Prune affected branches','Reduces fruit set','images/mango_hopper.png'),
+('Papaya','Papaya Ringspot Virus','Disease','Mosaic leaves, stunted growth','Vegetative','High','Use virus-free seedlings','No chemical cure','Remove infected plants','Sanitation','Reduces fruit yield','images/papaya_ringspot.png'),
+('Papaya','Papaya Mealybug','Pest','White cottony insects, leaf curl','Vegetative','Medium','Neem oil or insecticide','Imidacloprid','Introduce predators','Remove infested leaves','Causes stunted growth','images/papaya_mealybug.png'),
+('Cucumber','Downy Mildew','Disease','Yellow patches on leaves','Vegetative','High','Fungicide application','Mancozeb','Trichoderma spp.','Ensure airflow','Affects leaves and fruits','images/cucumber_downy_mildew.png'),
+('Cucumber','Cucumber Beetle','Pest','Chewed leaves, yellowing','Vegetative','Medium','Use insecticides','Carbaryl 0.2%','Release predatory beetles','Trap crops','Reduces growth and fruit quality','images/cucumber_beetle.png'),
+('Chili','Thrips','Pest','Silvering leaves, deformed flowers','Flowering','Medium','Neem oil or insecticide','Imidacloprid','Encourage predatory insects','Sanitation','Affects flowers and fruit set','images/chili_thrips.png'),
+('Chili','Anthracnose','Disease','Dark sunken lesions on fruits','Fruiting','High','Fungicide spray','Mancozeb 0.25%','Trichoderma spp.','Remove infected fruits','Reduces marketable yield','images/chili_anthracnose.png'),
+('Onion','Onion Thrips','Pest','Silver streaks on leaves','Vegetative','Medium','Spray insecticide','Imidacloprid','Predatory mites','Crop rotation','Reduces bulb size','images/onion_thrips.png'),
+('Onion','Downy Mildew','Disease','White mold on leaves','Vegetative','Medium','Fungicide spray','Mancozeb','Trichoderma spp.','Good drainage','Causes leaf loss','images/onion_downy_mildew.png'),
+('Cabbage','Cabbage Worm','Pest','Chewed leaves','Vegetative','Medium','Spray Bacillus thuringiensis','Bacillus thuringiensis','Parasitic wasps','Remove infested leaves','Reduces cabbage head formation','images/cabbage_worm.png'),
+('Cabbage','Black Rot','Disease','V-shaped yellow lesions on leaf margins','Vegetative','High','Copper fungicide','Copper oxychloride','Trichoderma spp.','Sanitation and crop rotation','Bacterial disease reduces yield','images/cabbage_black_rot.png'),
+('Strawberry','Red Spider Mite','Pest','Webs and yellowing leaves','Vegetative','Medium','Miticide spray','Abamectin 0.1%','Predatory mites','Remove debris','Reduces photosynthesis','images/strawberry_mite.png'),
+('Strawberry','Gray Mold','Disease','Fuzzy gray mold on fruits','Fruiting','High','Fungicide application','Mancozeb','Trichoderma spp.','Remove infected fruits','Fungal disease reduces fruit quality','images/strawberry_gray_mold.png');
